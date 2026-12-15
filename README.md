@@ -31,6 +31,6 @@ Inputs stay on your device. No account, bank connection or analytics. The app wo
 
 ## Author
 
-SaveRail was designed, developed and is maintained by [YC - Z3ld0](https://www.ycojuc.dev/).
+SaveRail was designed, developed and is maintained by [Yedi Cojuc](https://www.ycojuc.dev/).
 
 © 2026 · [MIT License](LICENSE)
