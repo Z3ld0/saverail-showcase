@@ -1,26 +1,34 @@
 # SaveRail
 
-Savings planning around the days you actually get paid.
+**English** · [Español](README.es.md) · [Français](README.fr.md)
 
-[Open SaveRail](https://www.ycojuc.dev/herramientas/saverail/) · [Portfolio](https://www.ycojuc.dev/)
+**A savings plan for the days you get paid.**
 
-Choose a savings goal, set your pay schedule, and see how much room you have after expenses.
+Set a goal, enter your pay schedule, and see what you can put aside without touching your cash buffer.
+
+[Open the app](https://www.ycojuc.dev/herramientas/saverail/)
+
+![SaveRail | Sample workspace](docs/preview.png)
 
 ## What it does
 
-- Build a plan from paydays, essential expenses, and a cash buffer.
-- Record actual contributions and compare ways to recover after a missed payday.
-- Export a neutral calendar reminder or an encrypted backup.
+- Plan by payday, not just by month.
+- Record what you actually saved and replan after a missed contribution.
+- Export a calendar reminder or an encrypted backup.
 
-## Try it locally
+## Run locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Run `npm test` for automated tests or `npm run build` for a static build. The installed web app supports offline use after setup. The interface is available in English, Español and Français, with separate ISO currency choices.
+Verify with `npm test` and `npm run build`.
 
-**Your data stays on your device.** No account or bank connection is required. Local records are optional; encrypted backup files are exported only when you choose.
+## Privacy
 
-Maintained by [Yediel Cojuc](https://www.ycojuc.dev/).
+Inputs stay on your device. No account, bank connection or analytics. The app works offline after its first load.
+
+## Author
+
+Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).

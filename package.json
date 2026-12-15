@@ -2,7 +2,7 @@
   "name": "saverail",
   "private": true,
   "version": "1.0.0",
-  "author": "Yediel Cojuc",
+  "author": "YC - Z3ld0",
   "type": "module",
   "scripts": {
     "dev": "vite",
