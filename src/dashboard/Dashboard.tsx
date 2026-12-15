@@ -377,7 +377,7 @@ export function Dashboard(props: DashboardProps & {
             <span>
               <strong>SaveRail</strong>
               <small lang="en" className="sr-signature">
-                Made by <a href="https://www.ycojuc.dev/" target="_blank" rel="noopener noreferrer">YC - Z3ld0</a> · {today.slice(0, 4)}
+                Made by <a href="https://www.ycojuc.dev/" target="_blank" rel="noopener noreferrer">Yedi Cojuc</a> · {today.slice(0, 4)}
               </small>
             </span>
           </div>

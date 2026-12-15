@@ -156,13 +156,13 @@ async function runDevice(browser, deviceName) {
         `Offline startup retains the ${locale.tag} language on ${deviceName}.`);
       const selectedLanguage = await page.locator('select[data-language]').inputValue();
       assert.ok(isLanguage(selectedLanguage, locale.language), `Offline selector retains ${locale.tag}.`);
-      assert.equal(await signature.textContent(), `Made by YC - Z3ld0 · ${year}`);
-      const author = signature.getByRole('link', { name: 'YC - Z3ld0', exact: true });
+      assert.equal(await signature.textContent(), `Made by Yedi Cojuc · ${year}`);
+      const author = signature.getByRole('link', { name: 'Yedi Cojuc', exact: true });
       assert.equal(await author.getAttribute('href'), 'https://www.ycojuc.dev/');
     }
     await page.clock.setFixedTime(january);
     await page.reload({ waitUntil: 'domcontentloaded' });
-    assert.equal(await signature.textContent(), `Made by YC - Z3ld0 · ${year + 1}`,
+    assert.equal(await signature.textContent(), `Made by Yedi Cojuc · ${year + 1}`,
       'The footer follows the local calendar on the next offline launch.');
   } finally {
     await context.close();

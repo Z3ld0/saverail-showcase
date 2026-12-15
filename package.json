@@ -3,7 +3,7 @@
   "license": "MIT",
   "private": true,
   "version": "1.0.0",
-  "author": "YC - Z3ld0",
+  "author": "Yedi Cojuc",
   "type": "module",
   "scripts": {
     "dev": "vite",
