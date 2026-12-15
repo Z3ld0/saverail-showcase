@@ -1,0 +1,135 @@
+.sr-dashboard .sr-replan, .sr-dashboard .sr-footer-actions .sr-backup {
+  color: var(--sr-amber);
+}
+.sr-dashboard .sr-replan {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: 0;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px;
+  min-height: 40px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 560;
+}
+.sr-dashboard .sr-replan:hover { color: #ffe0ae; }
+.sr-dashboard .sr-replan-note {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  color: #c9c1b7;
+}
+.sr-replan-note:has(span) { margin-top: 8px; }
+.sheet:has(.replan) { width:min(880px,calc(100% - 24px)); }
+.sheet .replan-bar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:14px;
+  font-size:.9rem;
+  color:#efbb76;
+}
+.sheet .replan-bar .quiet { font-size:.85rem; min-height:34px; padding:4px 0; }
+.replan-inputs, .replan-options {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+}
+.replan-inputs { align-items:end; }
+.replan-totals {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 20px;
+  padding:15px 0;
+  font-size:.85rem;
+  color:#bab5ae;
+}
+.replan-totals b { color:#fdf6e8; font-weight:550; }
+.sheet .replan .reference-note { font-size:.82rem; color:#c7b8a7; margin:8px 0; }
+.sheet .replan-totals + .reference-note { margin-top:-4px; margin-bottom:15px; }
+.sheet .replan-options button {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  text-align:left;
+  font-weight:430;
+  gap:13px;
+  background:#0a0a09;
+  padding:16px;
+  border-radius:14px;
+  font-variant-numeric:tabular-nums;
+  overflow-wrap:anywhere;
+}
+.sheet .replan-options button:not(:disabled):hover { border-color:#ce9f6e; }
+.sheet .replan-options [aria-pressed=true],
+.sheet .replan-options button[aria-pressed=true]:hover {
+  border-color:var(--amber);
+  background:#201508;
+}
+.option-head {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:.94rem;
+  font-weight:600;
+  letter-spacing:-.015em;
+}
+.option-head svg { color:#ffac59; flex:none; }
+.option-head svg + svg { margin-left:auto; }
+.sheet .replan-options [aria-pressed=true] .option-head { color:#ffb364; }
+.option-values { display:grid; gap:10px; }
+.option-values > span {
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:4px 6px;
+  flex-wrap:wrap;
+  color:#bdb7ae;
+  font-size:.8rem;
+}
+.option-values b { font-size:.88rem; font-weight:590; color:#f8f6f0; }
+.sheet .replan-options button:disabled { opacity:1; border-color:#393631; }
+.sheet .replan-options button:disabled .option-head svg { color:#a59c92; }
+.replan-warning {
+  font-size:.8rem;
+  color:#d5b599;
+  line-height:1.4;
+  border-top:1px solid #413326;
+  padding-top:10px;
+}
+.preview-paydays { margin-top:14px; border-block:1px solid #35302a; }
+.preview-paydays summary {
+  color:#efc18c;
+  font-size:.88rem;
+  padding:13px 0;
+  cursor:pointer;
+}
+.preview-paydays table { width:100%; table-layout:fixed; text-align:right; font-size:.85rem; }
+.preview-paydays th,.preview-paydays td { padding:8px 2px; overflow-wrap:anywhere; }
+.preview-paydays th:first-child,.preview-paydays td:first-child { text-align:left; }
+.preview-paydays th { color:#bdb7ae; font-weight:450; }
+.sheet .replan p.replan-notice { margin-block:14px; font-size:.84rem; }
+.sheet .record-history .replan-link { color:#ffc07b; border-color:#704f2d; background:#1b1109; margin-bottom:12px; }
+.sheet .replan [role=alert] { color:#ffae90; }
+@media(max-width:760px) {
+  .replan-options { grid-template-columns:1fr; gap:10px; }
+  .replan-inputs { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .replan-inputs label:first-child { grid-column:1/-1; }
+  .sheet .replan-options button { padding:12px; gap:10px; }
+  .option-values { grid-template-columns:1fr 1fr; gap:8px; }
+  .option-values > span { display:grid; gap:2px; }
+  .sheet .replan-bar { margin-bottom:8px; }
+  .sheet .replan-totals { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+  .sheet .replan-totals b { display:block; overflow-wrap:anywhere; }
+  .sheet .replan-inputs input[type=date] { padding-inline:5px; }
+}
+@media(max-width:365px) {
+  .replan-inputs { grid-template-columns:1fr; }
+}

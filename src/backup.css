@@ -1,0 +1,159 @@
+.sheet .backup { min-width:0; }
+.backup-tabs {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:5px;
+  padding:4px;
+  margin:0 0 18px;
+  border:1px solid #393733;
+  border-radius:13px;
+  background:#090909;
+}
+.sheet .backup-tabs button {
+  min-width:0;
+  min-height:42px;
+  padding:8px 9px;
+  background:transparent;
+  border-color:transparent;
+}
+.sheet .backup-tabs button[aria-pressed=true] {
+  color:#ffae59;
+  background:#2b1e12;
+  border-color:#795536;
+}
+.backup-sections {
+  min-width:0;
+  margin:18px 0 0;
+  padding:0;
+  border:0;
+}
+.backup-sections legend {
+  padding:0 0 7px;
+  color:#dedbd6;
+  font-size:.86rem;
+  font-weight:560;
+}
+.sheet .backup .backup-section {
+  display:grid;
+  grid-template-columns:24px minmax(0,1fr);
+  align-items:start;
+  gap:10px;
+  padding:12px 0;
+  border-top:1px solid #33322f;
+  cursor:pointer;
+}
+.backup-section .backup-check { padding-top:2px; }
+.backup-section strong,.backup-section small { display:block; }
+.backup-section strong { color:#f0eee9; font-size:.9rem; font-weight:580; }
+.backup-section small {
+  margin-top:3px;
+  color:#aaa69f;
+  font-size:.79rem;
+  font-weight:420;
+  line-height:1.4;
+}
+.backup-records {
+  margin:4px 0 18px 24px;
+  padding:12px 0 0 12px;
+  border-left:1px solid #514e49;
+}
+.backup-record-tools { display:grid; gap:6px; }
+.backup-record-tools > span { color:#bdb8b0; font-size:.8rem; }
+.backup-record-tools > div { display:flex; flex-wrap:wrap; gap:5px 10px; }
+.sheet .backup .backup-record-tools button {
+  min-height:40px;
+  padding:6px 8px;
+  color:#ffae59;
+  font-size:.8rem;
+}
+.backup-records ul,.backup-summary-goals,.backup-scenarios {
+  list-style:none;
+  margin:9px 0 0;
+  padding:0;
+}
+.backup-records ul { max-height:34dvh; overflow-y:auto; overscroll-behavior:contain; }
+.sheet .backup .backup-record {
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  align-items:start;
+  gap:9px;
+  padding:9px 5px 9px 0;
+  border-top:1px solid #2c2b28;
+  cursor:pointer;
+  font-size:.8rem;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.backup-record input[type=checkbox] { margin-top:1px; }
+.backup-field { margin-top:15px; }
+.backup-password,.backup-file {
+  position:relative;
+  display:flex;
+  align-items:center;
+  min-width:0;
+}
+.backup-password > svg,.backup-file > svg {
+  position:absolute;
+  left:13px;
+  z-index:1;
+  flex:none;
+  color:#b6b2ae;
+  pointer-events:none;
+}
+.sheet .backup .backup-password input { padding-left:40px; }
+.sheet .backup .backup-file input[type=file] {
+  min-height:48px;
+  padding:8px 8px 8px 40px;
+  font-size:.82rem;
+  overflow:hidden;
+}
+.backup-filename { overflow-wrap:anywhere; font-size:.8rem!important; }
+.sheet .backup .backup-warning { color:#e0b682; }
+.sheet .backup .backup-error { color:#ffae90; }
+.sheet .backup .backup-success { color:#efbb76; }
+.sheet .backup .backup-muted { color:#aaa69f; font-size:.81rem; }
+.sheet .backup footer { position:static; margin-top:22px; }
+.backup-summary { margin-top:17px; }
+.backup-summary h3 { margin:0 0 8px; }
+.backup-summary summary {
+  padding:13px 0;
+  color:#efbb76;
+  cursor:pointer;
+  overflow-wrap:anywhere;
+  font-size:.9rem;
+  font-weight:560;
+}
+.backup-summary-part {
+  border-top:1px solid #33322f;
+}
+.backup-facts { margin:0; }
+.sheet .backup .backup-facts div { gap:12px; padding:8px 0; font-size:.82rem; }
+.backup-facts dt { color:#aaa69f; line-height:1.35; }
+.backup-facts dd { max-width:58%; font-variant-numeric:tabular-nums; }
+.backup-summary-goals li,.backup-scenarios li,.backup-receipt {
+  display:grid;
+  gap:4px;
+  padding:10px 0;
+  border-top:1px solid #2c2b28;
+  color:#bbb7af;
+  font-size:.8rem;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.backup-summary-goals li strong,.backup-scenarios li strong,.backup-receipt strong { color:#f0eee9; font-weight:590; }
+.backup-scenarios { margin:0; }
+.backup-receipt { margin-top:10px; }
+.backup-impact {
+  padding-top:8px;
+  border-top:1px solid #514e49;
+}
+.sheet .backup .backup-impact p { margin:9px 0; font-size:.82rem; }
+.backup-impact p::before { content:'•'; margin-right:8px; color:var(--amber); }
+
+@media(max-width:500px) {
+  .backup-tabs { margin-bottom:14px; }
+  .backup-records { margin-left:16px; padding-left:9px; }
+  .sheet .backup .backup-facts div { align-items:flex-start; }
+  .backup-facts dd { max-width:52%; }
+  .backup-record-tools > div { gap:3px; }
+}

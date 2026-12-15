@@ -1,0 +1,21 @@
+{
+  "name": "SaveRail",
+  "author": "Yediel Cojuc",
+  "path": "/herramientas/saverail/",
+  "icon": "/herramientas/saverail/icon.svg",
+  "free": true,
+  "locales": {
+    "en-CA": {
+      "subtitle": "Savings by payday",
+      "description": "See how much you can save on payday. Compare three scenarios, prioritize goals and export your calendar."
+    },
+    "es-MX": {
+      "subtitle": "Ahorro por día de cobro",
+      "description": "Calcula cuánto apartar en tu próximo cobro. Compara tres escenarios, ordena tus metas y exporta tu calendario."
+    },
+    "fr-CA": {
+      "subtitle": "Épargne à chaque paie",
+      "description": "Voyez combien mettre de côté à chaque paie. Comparez trois scénarios, classez vos objectifs par priorité et exportez votre calendrier."
+    }
+  }
+}
